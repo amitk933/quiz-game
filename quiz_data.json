@@ -1,0 +1,32 @@
+[
+  {
+    "question": "What is the output of print(2 ** 3)?",
+    "options": ["6", "8", "9", "12"],
+    "answer": "8",
+    "category": "Python"
+  },
+  {
+    "question": "Which keyword is used to define a function in Python?",
+    "options": ["func", "def", "define", "function"],
+    "answer": "def",
+    "category": "Python"
+  },
+  {
+    "question": "What is the capital of France?",
+    "options": ["Berlin", "Madrid", "Paris", "Rome"],
+    "answer": "Paris",
+    "category": "GK"
+  },
+  {
+    "question": "What represents the logic False in Python?",
+    "options": ["0", "1", "false", "False"],
+    "answer": "False",
+    "category": "Python"
+  },
+  {
+    "question": "Which data type is immutable?",
+    "options": ["List", "Dictionary", "Tuple", "Set"],
+    "answer": "Tuple",
+    "category": "Python"
+  }
+]
